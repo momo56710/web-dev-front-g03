@@ -1,0 +1,72 @@
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+  :root {
+    --gray : hsl(228, 12%, 48%);
+    --green700 :hsl(158, 42%, 18%);
+      --green500 :          hsl(158, 36%, 37%);
+  }
+  body{
+    background-color: hsl(30, 38%, 92%);
+    display: grid;
+    place-content: center;
+    min-height: 100vh;
+  }
+  main {
+    display: flex;
+    width: fit-content;
+    margin: auto;
+    background-color: white;
+    border-radius: 20px;
+    font-family:  "Fraunces", serif;
+
+  }
+  .productImg {
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    height: 440px;
+  }
+  .detailsCnt{
+    width: 285px;
+    padding: 20px 30px;
+  }
+    p{
+color: var(--gray);
+font-family: "Montserrat" , serif;
+  }
+  .prdcttype{
+    
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    
+  }
+  .priceCnt{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+  #newPrice{
+    font-size: 2em;
+    font-weight: bold;
+     font-family:  "Fraunces", serif;
+     color: var(--green500);
+  }
+  #oldPrice{
+    text-decoration: line-through;
+  }
+  button{
+    all: unset;
+    background-color: var(--green500);
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    font-family: "Montserrat" , serif;
+    font-weight: bold;
+    color: white;
+    border-radius: 15px;
+  }
+  button:hover{
+    background-color: var(--green700);
+    cursor: pointer;
+  }
+  button:active{
+    background-color: hsl(159, 94%, 7%);
+  }
