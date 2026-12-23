@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- This tells the browser how to display text -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the website responsive on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The title displayed in the browser tab -->
+    <title>My Personal Website</title>
+
+    <style>
+        /* Remove default spacing from all elements */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Main page style */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #101010;
+            color: white;
+        }
+
+        /* Navigation bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 10%;
+            background-color: #181818;
+        }
+
+        /* Website logo */
+        .logo {
+            color: #00e5a0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Navigation links */
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #00e5a0;
+        }
+
+        /* Main introduction section */
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        /* Highlighted text */
+        .hero span {
+            color: #00e5a0;
+        }
+
+        .hero p {
+            color: #aaaaaa;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        /* Button design */
+        .btn {
+            background-color: #00e5a0;
+            color: #101010;
+            padding: 14px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: white;
+        }
+
+        /* About section */
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+            background-color: #181818;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #aaaaaa;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #888888;
+        }
+
+        /* Responsive design for mobile phones */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation menu -->
+    <nav>
+        <div class="logo">MyWebsite.</div>
+
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <!-- Main welcome section -->
+    <section class="hero" id="home">
+
+        <!-- Your name goes here -->
+        <h1>Hello, I'm <span>Amine</span></h1>
+
+        <!-- A short description about yourself -->
+        <p>I'm a student learning web development.</p>
+
+        <!-- Button that takes visitors to the About section -->
+        <a href="#about" class="btn">Discover More</a>
+
+    </section>
+
+    <!-- About me section -->
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hello! I'm Amine. I'm learning HTML, CSS and JavaScript.
+            I enjoy creating websites and learning new technologies.
+        </p>
+
+    </section>
+
+    <!-- Bottom of the website -->
+    <footer>
+        <p>© 2026 MyWebsite. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript runs the interactive parts of a website.
+
+        // Display a message in the browser console.
+        console.log("Welcome to my website!");
+    </script>
+
+</body>
+</html>

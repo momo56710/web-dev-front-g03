@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+body {
+    font-family: "DM Sans", sans-serif;
+
+}
+.important {
+    color: rgb(39, 155, 155);
+}
+.description{
+    font-size: 2em; /* 16px = 1em*/
+    color: rgb(195, 8, 8);
+  
+    font-weight: bolder;
+}
+#submition{
+   border: 2px groove black;
+   border-radius: 10px;
+   margin: auto;
+   padding: 35px;
+   width: 500px;
+   /* background-image: url("./images/nature.webp"); */
+   background-size: 100% 100%;
+   background-repeat: no-repeat;
+   background-position: right;
+   background-size: cover;
+   
+}

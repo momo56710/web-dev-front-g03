@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link rel="shortcut icon" href="https://www.gstatic.com/search-console/scfe/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="description" content="this my personal page welcome">
+    <meta name="keywords" content="web development learning trying ">
+</head>
+<style>
+   .navBar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    position: fixed;
+    width: 100vw;
+    top: 0;
+    background-color: white;
+   }
+   ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 20px;
+   }
+   nav {
+    order:1;
+   }
+   .btn {
+    order: 2;
+   }
+   #logo {
+    order: 3;
+   }
+</style>
+
+<body>
+    <header>
+        <div class="navBar">
+            <div id="logo">
+                <img src="https://imgs.search.brave.com/WXC1s641l0NmBqrbNjmUSfMfnIJecxptpX918fNPPfw/rs:fit:0:180:1:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vdmlzdGFwcmlu/dC9pbWFnZXMvd18x/MDI0LGhfMzQ3LGNf/c2NhbGUvdjE3NTMy/NTcyMTEvaWRlYXMt/YW5kLWFkdmljZS1w/cm9kL2Jsb2dhZG1p/bi9nb29nbGUtbG9n/by9nb29nbGUtbG9n/by5qcGc_X2k9QUE"
+                    alt="logo google" height="50px">
+            </div>
+            <nav>
+                <ul>
+                    <li>home</li>
+                    <li>about</li>
+                    <li>contact</li>
+                </ul>
+            </nav>
+            <div class="btn">
+                <button>sign in</button>
+                <button>sign up</button>
+            </div>
+        </div>
+        <center style="margin-top: 100px;">
+            <h1 id="welcome" class="important">welcome visitor</h1>
+        </center>
+    </header>
+    <hr>
+    <main>
+        <h1 class="important">our main page</h1>
+        <p class="description">this <i>a paragraph</i></p>
+        <section>
+            <h2 class="important">read this will blow ur mind</h2>
+
+            <p>whome who <span style="color: red;"> tries </span> <a href="./pages/about.html" target="_blank">click
+                    here</a> to get in <br> shall love the work we do</p>
+            <article>
+                <h6>im just here for the vibes</h6>
+            </article>
+        </section>
+        top languages to learn
+        <ol type="i" start="10">
+            <li>en</li>
+            <li>ar</li>
+            <li>es</li>
+        </ol>
+        <h2>Bring to the workshop</h2>
+        <ul>
+            <li>Laptop, charged</li>
+            <li>A question you got stuck on</li>
+
+        </ul>
+        <h2>How to get set up</h2>
+        <p id="good" class="paragraph">this a diffrent one</p>
+        <ol start="1" type="1">
+            <li>Install VS Code</li>
+            <li>Install Node.js</li>
+            <li>Clone the starter repo</li>
+        </ol>
+        <p class="description paragraph">this a paragraph</p>
+        <img src="./images/nature.webp" alt="image of nature">
+        <iframe src="https://webdev.momodev.cc/course/course-02#links-media" frameborder="0" width="800"
+            height="500"></iframe>
+        <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/Jhg45kqunuE?si=4psb53EbpAbTGIio&autoplay=1&mute=1&control=0"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <table border="1">
+            <tr>
+                <th>id</th>
+                <th>name</th>
+                <th colspan="2">score</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>amine</td>
+                <td>68</td>
+                <td>pass</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>hmida</td>
+                <td>43</td>
+                <td>fail</td>
+            </tr>
+        </table>
+        <button>click here</button>
+        <form id="submition" action="./pages/about.html">
+            <label for="firstname">first name</label>
+            <input type="text" name="firstname" value="mohamed" required>
+            <br>
+            <label for="lastname">last name</label>
+            <input type="text" name="lastname" required>
+            <br>
+            <label for="email">Email</label>
+            <input type="email" placeholder="example@email.com" name="email" required>
+            <br>
+            <label for="email">age</label>
+            <input type="number" name="age" required>
+            <br>
+            <label for="password">password</label>
+            <input type="password" name="password" required>
+            <br>
+            <input type="checkbox" name="terms" value="agree"> <label for="agree">i agree to the <a
+                    href="./aipage.html">trems of service</a></label>
+            <br>
+            <input type="submit" value="submit">
+        </form>
+        <br>
+        <form action="./pages/about.html">
+            <label for="question1">what are we studying</label>
+            <br>
+            <input type="radio" name="question1" value="webdev"> <label>web development</label> <br>
+            <input type="radio" name="question1" value="design"> <label>graphic design</label>
+            <br>
+            <label for="question2">what are we studying</label>
+            <br>
+            <input type="radio" name="question2" value="webdev"> <label>web development</label> <br>
+            <input type="radio" name="question2" value="design"> <label>graphic design</label>
+            <input type="date">
+            <input type="time">
+            <div>
+                <input type="range" id="volume" name="volume" min="0" max="11" />
+                <label for="volume">Volume</label>
+            </div>
+        </form>
+    </main>
+    <footer>
+
+    </footer>
+
+
+
+</body>
+
+</html>
