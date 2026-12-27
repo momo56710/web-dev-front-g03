@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fade In Page</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Tall sections, so you have to scroll to see the next one */
+        section {
+            min-height: 80vh;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Before the fade: invisible and a bit lower */
+        .hidden {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        /* The animation takes 1 second */
+        .fade {
+            transition: opacity 1s, transform 1s;
+        }
+    </style>
+</head>
+<body>
+
+    <section>
+        <h1 class="fade">Hello!</h1>
+        <p class="fade">Scroll down to see more text appear.</p>
+    </section>
+
+    <section>
+        <h2 class="fade">Second part</h2>
+        <p class="fade">This text fades in when you reach it.</p>
+    </section>
+
+    <section>
+        <h2 class="fade">A lazy image</h2>
+        <!-- loading="lazy": the browser downloads it only when you get close -->
+        <img class="fade" src="https://picsum.photos/600/400" loading="lazy"
+             width="600" height="400" alt="A random photo">
+    </section>
+
+    <section>
+        <h2 class="fade">The end</h2>
+        <p class="fade">You did it!</p>
+    </section>
+
+    <script>
+        // 1. Watch for elements coming onto the screen
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('hidden'); // show it
+                    observer.unobserve(entry.target);        // only once
+                }
+            });
+        });
+
+        // 2. Hide every .fade element, then start watching it
+        document.querySelectorAll('.fade').forEach((element) => {
+            element.classList.add('hidden');
+            observer.observe(element);
+        });
+    </script>
+
+</body>
+</html>
