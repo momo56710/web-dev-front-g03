@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+.josefin{
+    font-family: "josefin Sans";
+}
+.alata{
+    font-family: "Alata";
+}
+header {
+    background-image: url("./images/desktop/image-hero.jpg");
+    background-size: cover;
+     color: white;
+     padding-bottom: 20px;
+}
+a {
+    all: unset;
+    cursor: pointer;
+}
+.logo{
+    transition: scale 0.4s, opacity 0.8s, transform 0.6s;
+}
+.logo:hover{
+    scale: 1.3;
+    opacity: 0.2;
+    transform: rotateX(180deg);
+    transform: skewX(30deg)
+}
+.headernav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 50px;
+}
+
+.headernav ul {
+    list-style: none;
+    display: flex;
+    gap: 15px;
+
+   
+}
+.navLinks a::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 0;
+    background-color: white;
+    transition: all 0.4s;
+}
+.navLinks a:hover::after{
+    width: 100%;
+}
+.bigtitle{
+        margin: 40px 60px;
+}
+.title{
+    text-transform: uppercase;
+    font-weight: 300;
+    font-size: 4em;
+
+    width: fit-content;
+    padding: 10px;
+    letter-spacing: 3px;
+}
+header p {
+    
+    border: 2px solid white;
+}
+.smalltitle{
+     font-size: 2em;
+}
+main {
+    margin-top: 70px;
+    max-width: 1440px;
+    margin-inline: auto;
+}
+.interactive{
+    position: relative;
+    width: fit-content;
+    margin: auto;
+}
+.interactive div{
+    position: absolute;
+    bottom: -30px;
+    right: -200px;
+    max-width: 500px;
+    background-color: white;
+    padding: 20px 30px;
+}
+.ourcreation{
+    margin-top: 100px;
+}
+.mainourcreation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    max-width: 1440px;
+    margin: auto;
+}
+button{
+    all: unset;
+    font-size: 1em !important;
+    padding: 10px 40px !important;
+    border: 1px solid black;
+    transition: all 0.6s;
+    cursor: pointer;
+}
+button:hover{
+    background-color: black;
+    color: white;
+    /* scale: 1.2; */
+    opacity: 0.6;
+}
+button:active{
+   /* scale: 0.7; */
+   opacity: 1;
+   background-color: blue;
+}
+article {
+    display: grid;
+    grid-template-columns: repeat(4,
+    200px);
+    gap: 10px;
+    margin: 0 50px;
+}
+.interactive img {
+    width: min(90vw,600px);
+}
+article div {
+        height: 400px;
+        position: relative;
+}
+article div p {
+    position: absolute;
+    bottom: 10px;
+    color: white;
+}
+.deepearth{
+    background-image: url("./images/desktop/image-deep-earth.jpg");
+    background-size: cover;
+}
+footer {
+    background-color: black;
+    color: white;
+}
+#hammenu{
+    display: none;
+}
+
+@media screen and (max-width : 1000px) {
+    body {
+        background-color: blue;
+    }
+    .headernav ul {
+        display: none;
+    }
+    #hammenu{
+    display: block;
+}
+header{
+    min-height: 100vh;
+}
+.interactive div{
+    position: static;
+}
+article {
+    grid-template-columns: 1fr;
+}
+article div {
+        height: 150px;
+        position: relative;
+}
+}
+@media screen and (max-width : 400px) {
+    body {
+        background-color: red;
+    }
+}
